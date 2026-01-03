@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useParams } from 'react-router-dom';
-import ReactPlayer from 'react-player/youtube';
+import ReactPlayer from 'react-player';
 import { videos, comments, relatedVideos } from '@/data/mock';
 import { Button } from '@/components/ui/button';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';

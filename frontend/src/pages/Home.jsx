@@ -1,6 +1,6 @@
 import React from 'react';
-import { CategoryPills } from './CategoryPills';
-import { VideoCard } from './VideoCard';
+import { CategoryPills } from '@/components/home/CategoryPills';
+import { VideoCard } from '@/components/home/VideoCard';
 import { videos } from '@/data/mock';
 
 export function Home() {
